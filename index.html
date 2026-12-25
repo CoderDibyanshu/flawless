@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>flawless! — Continuity Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>flawless!</h1>
+        <p class="subtitle">continuity for the future — daily habit & streak tracker</p>
+      </div>
+      <div class="header-actions">
+        <button id="btn-export" type="button">Export JSON</button>
+        <button id="btn-theme" type="button">Light / Dark</button>
+      </div>
+    </header>
+
+    <form id="habit-form" class="add-form">
+      <input id="habit-input" type="text" placeholder="Add a daily habit (e.g. Read 20 pages)" required maxlength="60" />
+      <button type="submit" class="primary">Add Habit</button>
+    </form>
+
+    <section class="stats" id="stats"></section>
+    <section id="habits" class="habits"></section>
+    <section class="heatmap-card">
+      <h2>12-Week Activity Heatmap</h2>
+      <div id="heatmap" class="heatmap"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
